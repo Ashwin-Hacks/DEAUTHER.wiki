@@ -1,0 +1,2 @@
+Welcome to the DEAUTHER wiki!
+This Project Is a Jailbreaker++. I think you know about Deauther with esp8266 it's a normal one but what I create now same perform Deauth attack with esp866 but with insane power of the esp8266 like it work it's full power one of the speedest deauth attack with esp32 board just try the device and give your feed
